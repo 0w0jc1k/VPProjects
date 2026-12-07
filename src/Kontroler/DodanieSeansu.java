@@ -2,7 +2,6 @@ package Kontroler;
 
 import Model.IModelMultikina;
 
-/** Polecenie menu: dodanie seansu (PU08). */
 public class DodanieSeansu extends Polecenie {
 
     public DodanieSeansu(IModelMultikina aModel) {

@@ -3,7 +3,6 @@ package Kontroler;
 import Model.IModelMultikina;
 import UrzadzeniaKasy.ITerminal;
 
-/** PU05 Przyjęcie płatności przez terminal płatniczy. */
 public class PrzyjeciePlatnosci extends Operacja {
     private IModelMultikina _model;
     private ITerminal _terminal;

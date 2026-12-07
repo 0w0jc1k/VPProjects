@@ -2,7 +2,6 @@ package Kontroler;
 
 import Model.IModelMultikina;
 
-/** Podklasa metody szablonowej: AnulowanieRezerwacji. */
 public class AnulowanieRezerwacji extends OperacjaNaMiejscach {
     private String _idRezerwacji;
 

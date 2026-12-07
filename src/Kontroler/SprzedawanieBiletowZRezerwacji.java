@@ -3,7 +3,6 @@ package Kontroler;
 import Model.IModelMultikina;
 import UrzadzeniaKasy.IUrzadzeniaKasy;
 
-/** PU04 w wariancie sprzedaży na podstawie rezerwacji (PU04/F06): zmienia tylko trzy kroki algorytmu. */
 public class SprzedawanieBiletowZRezerwacji extends SprzedawanieBiletow {
     private String _idRezerwacji;
 

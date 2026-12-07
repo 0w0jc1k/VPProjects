@@ -3,7 +3,6 @@ package Kontroler;
 import Model.IModelMultikina;
 import UrzadzeniaKasy.IUrzadzeniaKasy;
 
-/** Podklasa metody szablonowej: PU04 Sprzedawanie biletów (rozszerzają go PU05, PU06, PU10 i PU11). */
 public class SprzedawanieBiletow extends OperacjaNaMiejscach {
     private IUrzadzeniaKasy _urzadzenia;
     private NaliczenieZnizki _znizki;

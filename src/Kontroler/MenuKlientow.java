@@ -2,7 +2,7 @@ package Kontroler;
 
 import Model.IModelMultikina;
 
-/** Menu zarządzania danymi klientów; po każdej zmianie odświeża wyświetlone dane. */
+//Po każdej zmianie menu Klientów jest odświeżane, żeby wyświetlało aktualną listę klientów.
 public class MenuKlientow extends MenuZarzadzania {
 
     public MenuKlientow(IModelMultikina aModel) {
