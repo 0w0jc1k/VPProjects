@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "out",
+    "java.compile.nullAnalysis.mode": "disabled",
+    "files.encoding": "utf8",
+    "files.exclude": {
+        "**/Kontroler_2": true,
+        "**/Model_2": true,
+        "**/IUrzadzeniaKasy": true
+    }
+}
