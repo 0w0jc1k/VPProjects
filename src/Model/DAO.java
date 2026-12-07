@@ -2,7 +2,7 @@ package Model;
 
 /**
  * Wzorzec Adapter (DAO): jedyna klasa komunikująca się z warstwą zasobów.
- * Symuluje operacje CRUD na bazie danych; klasy Modelu znają tylko interfejsy IDAO...
+ * Symuluje operacje CRUD na bazie danych; klasy Modelu znają tylko interfejsy IDAO
  */
 public class DAO implements IDAOSeansów, IDAOMiejsc, IDAOBiletów, IDAORezerwacji, IDAOKlientów {
 

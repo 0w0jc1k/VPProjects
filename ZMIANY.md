@@ -1,8 +1,3 @@
-# Zadanie 4 – poprawiony kod (folder `src`)
-
-Wygenerowany kod z Visual Paradigm (`Kontroler_2`, `Model_2`, `IUrzadzeniaKasy`) zostal nietkniety.
-Poprawiona wersja jest w `src` (pakiety `Kontroler`, `Model`, `UrzadzeniaKasy`, kodowanie UTF-8).
-
 ## Jak uruchomic
 - Terminal w folderze VPProjects: `uruchom.bat`
 - albo VS Code: otworz `src\Kontroler\SystemZarzadzaniaMultikinem.java` i uruchom `main`.
@@ -35,15 +30,9 @@ Oczekiwany wynik:
     wyjatek obsluguje `main` w miejscu wywolania.
 
 ## Co trzeba poprawic w Visual Paradigm, zeby diagram = kod
-- Nazwy pakietow: `Kontroler`, `Model`, `UrzadzeniaKasy`; usunac pakiet `Widok` i uzyc jednego `IModelMultikina` z pakietu `Model`.
-- Realizacje: DAO -> IDAOSeansów, IDAOMiejsc, IDAOBiletów, IDAOKlientów; DekoratorMiejsca -> IMiejsce; FabrykaMiejscaSprzedanego -> IFabrykaMiejsca
-  (musza byc relacje Realization, nie zaleznosci).
-- IModelMiejsc / ObsługaMiejsc: `pobierzStanSali(idSeansu : String)`; `zmienStanMiejsc ... : boolean`.
+-  usunac pakiet `Widok` i uzyc jednego `IModelMultikina` z pakietu `Model`.
 - ModelMultikina: usunac `pobirzRepertuar` i drugie `pobierzStanSali(Object)`. GrupaMiejsc: usunac `czyDostępne` (z „ę”).
 - SprzedawanieBiletowZRezerwacji: `#pobierzDane() : void`.
-- DAO i IDAOBiletów: ta sama nazwa operacji (`znajdźZniżkę`).
-- FabrykaMiejscaSprzedanego: `-dataSprzedaży : String` jako atrybut.
-- Atrybuty kolekcji: typ `Bilet` (itd.) + liczność `0..*` (generator zrobil z tego `Bilet[]`).
 - Dopisac konstruktory podklas (Polecenie i jego 8 podklas, AnulowanieRezerwacji, RezerwowanieMiejsc, ZwrocenieBiletu,
   SprzedawanieBiletow, SprzedawanieBiletowZRezerwacji, KontrolerKierownikaMultikina, MenuRepertuaru, MenuKlientow).
 - Po tych zmianach wygenerowac kod ponownie i porownac z `src`.

@@ -1,8 +1,8 @@
 package Model;
 
 /**
- * Wzorzec Fasada: graniczna klasa komponentu Model. Tworzy i łączy klasy wewnętrzne (DAO, Obsługa...,
- * obserwatorów) oraz przekazuje żądania Kontrolera do odpowiednich klas Obsługa...
+ * Wzorzec Fasada: graniczna klasa komponentu Model. Tworzy i łączy klasy wewnętrzne
+ * oraz przekazuje żądania Kontrolera do odpowiednich klas Obsługujących
  */
 public class ModelMultikina implements IModelMultikina {
     private ObsługaMiejsc _miejsca;
@@ -12,7 +12,6 @@ public class ModelMultikina implements IModelMultikina {
     private ObsługaSeansów _seanse;
 
     public ModelMultikina() {
-        // Jedno DAO (adapter warstwy zasobów) współdzielone przez wszystkie klasy Obsługa...
         DAO dao = new DAO();
         this._seanse = new ObsługaSeansów(dao);
         this._miejsca = new ObsługaMiejsc(dao);
