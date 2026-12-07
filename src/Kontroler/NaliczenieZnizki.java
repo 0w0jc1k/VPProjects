@@ -1,6 +1,5 @@
 package Kontroler;
 
-/** PU06 Naliczenie zniżki: uruchamia łańcuch zniżek dla rodzaju wybranego przez Sprzedawcę. */
 public class NaliczenieZnizki {
     private Znizka _lancuch;
 

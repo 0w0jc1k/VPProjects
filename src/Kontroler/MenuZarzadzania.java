@@ -2,7 +2,6 @@ package Kontroler;
 
 import Model.IModelMultikina;
 
-/** Abstrakcyjne menu zarządzania: przechowuje polecenia i wykonuje wybrane przez Kierownika. */
 public abstract class MenuZarzadzania {
     protected IModelMultikina _model;
     private Polecenie _odswiezenie;

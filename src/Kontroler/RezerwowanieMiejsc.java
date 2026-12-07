@@ -2,7 +2,6 @@ package Kontroler;
 
 import Model.IModelMultikina;
 
-/** Podklasa metody szablonowej: RezerwowanieMiejsc. */
 public class RezerwowanieMiejsc extends OperacjaNaMiejscach {
     private String _daneKlienta;
 

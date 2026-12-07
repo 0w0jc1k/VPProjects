@@ -2,7 +2,7 @@ package Kontroler;
 
 import Model.IModelMultikina;
 
-/** Menu zarządzania repertuarem; po każdej zmianie odświeża wyświetlony repertuar. */
+//Po każdej zmianie w repertuarze menu jest odświeżane, aby wyświetlało aktualny repertuar.
 public class MenuRepertuaru extends MenuZarzadzania {
 
     public MenuRepertuaru(IModelMultikina aModel) {

@@ -3,7 +3,6 @@ package Kontroler;
 import Model.IModelMultikina;
 import UrzadzeniaKasy.IUrzadzeniaKasy;
 
-/** Wzorzec Fasada: kontroler Kierownika; ma uprawnienia Sprzedawcy i dodatkowo zarządza repertuarem i klientami. */
 public class KontrolerKierownikaMultikina extends KontrolerSprzedawcy implements IKontrolerKierownikaMultikina {
 
     public KontrolerKierownikaMultikina(IModelMultikina aModel, IUrzadzeniaKasy aUrzadzenia) {

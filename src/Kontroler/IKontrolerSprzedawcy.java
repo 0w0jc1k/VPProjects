@@ -1,6 +1,5 @@
 package Kontroler;
 
-/** Usługi Kontrolera dla Sprzedawcy: każda operacja inicjuje jeden przypadek użycia. */
 public interface IKontrolerSprzedawcy {
 
     public void wyszukanieSeansu();

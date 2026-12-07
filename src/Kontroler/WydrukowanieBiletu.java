@@ -3,7 +3,6 @@ package Kontroler;
 import Model.IModelMultikina;
 import UrzadzeniaKasy.IDrukarka;
 
-/** PU10 Wydrukowanie biletu na drukarce biletów. */
 public class WydrukowanieBiletu extends Operacja {
     private IModelMultikina _model;
     private IDrukarka _drukarka;

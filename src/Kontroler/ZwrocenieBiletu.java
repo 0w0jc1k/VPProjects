@@ -2,7 +2,6 @@ package Kontroler;
 
 import Model.IModelMultikina;
 
-/** Podklasa metody szablonowej: ZwrocenieBiletu. */
 public class ZwrocenieBiletu extends OperacjaNaMiejscach {
     private String _numerBiletu;
 
